@@ -1,0 +1,11 @@
+services:
+  frontend:
+    build: .
+    container_name: productos_frontend
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      VITE_API_BASE_URL: http://localhost:8080/api
